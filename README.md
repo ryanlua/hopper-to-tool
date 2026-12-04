@@ -21,4 +21,4 @@ Supports shortcuts and undo/redo. Plugin button is only enabled when a supported
 
 ## License
 
-Hopper to Tool is available under the Apache 2.0 license. See [LICENSE.md](LICENSE.md) for details.
+Hopper to Tool is available under the Apache 2.0 license. See [LICENSE](LICENSE) for details.
