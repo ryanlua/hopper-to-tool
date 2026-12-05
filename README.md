@@ -6,7 +6,7 @@
 
 Roblox Studio plugin to help migrate from deprecated [HopperBin](https://create.roblox.com/docs/reference/engine/classes/HopperBin) instances to Tool by converting classes and scripts.
 
-* Replace [`HopperBin`](https://create.roblox.com/docs/reference/engine/classes/HopperBin) instances with [`Tool`](https://create.roblox.com/docs/reference/engine/classes/Tool#Unequipped)
+* Replace [`HopperBin`](https://create.roblox.com/docs/reference/engine/classes/HopperBin) instances with [`Tool`](https://create.roblox.com/docs/reference/engine/classes/Tool)
 * Convert scripts using HopperBin class methods
   * `HopperBin.Selected` → `Tool.Equipped`
   * `HopperBin.Deselected` → `Tool.Unequipped`
@@ -15,7 +15,7 @@ Supports shortcuts and undo/redo. Plugin button is only enabled when a supported
 
 ## Usage
 
-1. Install the Roblox Studio plugin
+1. Install the [Roblox Studio plugin](https://create.roblox.com/store/asset/127755570108720)
 2. Select HopperBin instances to convert
 3. Activate the plugin button
 
